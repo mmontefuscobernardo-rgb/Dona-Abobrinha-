@@ -1,0 +1,6 @@
+{
+  "name": "Dona Abobrinha - Alimentação Saudável",
+  "description": "Landing page de alta conversão para Dona Abobrinha: lanches e refeições saudáveis, sem glúten, sem conservantes e adoçados com frutas ou mel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
