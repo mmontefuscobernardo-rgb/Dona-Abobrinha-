@@ -1,6 +1,7 @@
 import React from 'react';
 import { ShoppingBag, MessageCircle, Sparkles, Heart } from 'lucide-react';
 import { BRAND_INFO } from '../data/landingData';
+import { BrandLogo } from './BrandLogo';
 
 interface NavbarProps {
   cartCount: number;
@@ -24,27 +25,13 @@ export const Navbar: React.FC<NavbarProps> = ({
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Brand Logo & Character Badge */}
-        <div 
+        <button 
           onClick={() => onNavigateSection('hero')}
-          className="flex items-center gap-3 cursor-pointer group"
+          className="text-left focus:outline-hidden"
+          aria-label="Ir para o início"
         >
-          <div className="w-12 h-12 rounded-full bg-emerald-800 text-amber-300 border-2 border-emerald-700 flex items-center justify-center font-black text-xl shadow-md group-hover:scale-105 transition-transform overflow-hidden relative">
-            <span className="text-2xl">🥒</span>
-          </div>
-          <div>
-            <div className="flex items-center gap-1.5">
-              <span className="font-extrabold text-xl sm:text-2xl text-emerald-950 tracking-tight font-serif">
-                {BRAND_INFO.name}
-              </span>
-              <span className="bg-amber-200 text-emerald-900 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider hidden sm:inline-block">
-                Artesanal
-              </span>
-            </div>
-            <p className="text-xs text-emerald-800/80 font-medium hidden xs:block">
-              {BRAND_INFO.tagline}
-            </p>
-          </div>
-        </div>
+          <BrandLogo size="md" />
+        </button>
 
         {/* Desktop Nav Links */}
         <nav className="hidden md:flex items-center gap-6 text-sm font-semibold text-emerald-900">

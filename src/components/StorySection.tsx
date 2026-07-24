@@ -1,6 +1,7 @@
 import React from 'react';
 import { Heart, Sparkles, UtensilsCrossed } from 'lucide-react';
 import { BRAND_INFO } from '../data/landingData';
+import { PROJECT_PHOTOS } from '../data/photos';
 
 export const StorySection: React.FC = () => {
   return (
@@ -17,7 +18,7 @@ export const StorySection: React.FC = () => {
               </div>
 
               <img
-                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=600"
+                src={PROJECT_PHOTOS.story}
                 alt="Testando receitas na cozinha Dona Abobrinha"
                 className="w-full h-72 object-cover rounded-xl border border-stone-200 mb-4"
               />

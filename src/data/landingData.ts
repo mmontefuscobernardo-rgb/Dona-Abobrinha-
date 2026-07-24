@@ -1,4 +1,5 @@
 import { Product, Testimonial, FaqItem } from '../types';
+import { PROJECT_PHOTOS } from './photos';
 
 export const BRAND_INFO = {
   name: 'Dona Abobrinha',
@@ -22,7 +23,7 @@ export const PRODUCTS: Product[] = [
     price: 12.90,
     description: 'Salgado macio, rico em fibras e proteínas. Perfeito para o lanche da tarde prático e nutritivo.',
     badges: ['Sem Glúten', 'Sem Conservantes', 'Proteico'],
-    image: 'https://images.unsplash.com/photo-1587536849024-da88f7229f38?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.muffinEspinafre,
     calories: '140 kcal',
     weight: '100g',
     popular: true
@@ -34,7 +35,7 @@ export const PRODUCTS: Product[] = [
     price: 13.90,
     description: 'Frango artesanal temperado com ervas naturais e massa fofinha sem glúten.',
     badges: ['Sem Glúten', 'Alto Valor Proteico', 'Artesanal'],
-    image: 'https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.muffinFrango,
     calories: '165 kcal',
     weight: '110g',
     popular: true
@@ -46,7 +47,7 @@ export const PRODUCTS: Product[] = [
     price: 16.00,
     description: 'Croque por fora, macio por dentro. Adoçado exclusivamente com tâmaras orgânicas.',
     badges: ['Adoçado com Fruta', 'Sem Glúten', 'Zero Açúcar Refinado'],
-    image: 'https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.cookiesTamaras,
     calories: '180 kcal / porção',
     weight: '120g',
     popular: true
@@ -58,7 +59,7 @@ export const PRODUCTS: Product[] = [
     price: 18.50,
     description: 'Fatia generosa e aromática, preparada com bananas d’água maduras, mel puro e especiarias.',
     badges: ['Adoçado com Mel e Fruta', 'Sem Glúten', 'Sem Leite'],
-    image: 'https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.boloBananaMel,
     calories: '190 kcal',
     weight: '130g'
   },
@@ -69,7 +70,7 @@ export const PRODUCTS: Product[] = [
     price: 129.90,
     description: '5 Muffins Salgados Sortidos + 5 Doces Funcionais (Cookies e Bolinhos). Praticidade total para a semana!',
     badges: ['Melhor Custo-Benefício', 'Frete Promocional', 'Congelamento Prático'],
-    image: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.kitSemanaLeve,
     calories: 'Variado',
     weight: '10 Unidades',
     popular: true
@@ -81,7 +82,7 @@ export const PRODUCTS: Product[] = [
     price: 99.00,
     description: 'Lanches nutritivos e saborosos testados e aprovados pelos pequenos. Zero açúcar refinado!',
     badges: ['Ideal para Lancheira', '100% Natural', 'Sem Glúten'],
-    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.comboFamilia,
     calories: 'Variado',
     weight: '8 Unidades'
   },
@@ -92,7 +93,7 @@ export const PRODUCTS: Product[] = [
     price: 11.50,
     description: 'Snack crocante assado no forno, temperado com páprica, azeite extra virgem e sal do Havaí.',
     badges: ['Sem Glúten', 'Vegano', 'Proteína Vegetal'],
-    image: 'https://images.unsplash.com/photo-1514944288352-18d7178450f1?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.snackGraoBico,
     calories: '120 kcal',
     weight: '80g'
   },
@@ -103,7 +104,7 @@ export const PRODUCTS: Product[] = [
     price: 14.90,
     description: 'A alternativa perfeita ao pão tradicional. Massa elástica, quentinha e sem derivados de trigo.',
     badges: ['Sem Glúten', 'Sem Leite', 'Artesanal'],
-    image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&q=80&w=600',
+    image: PROJECT_PHOTOS.paoMandioquinha,
     calories: '150 kcal',
     weight: '120g'
   }
@@ -114,7 +115,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: '1',
     name: 'Fernanda Bragança',
     handle: '@fernanda.braganutri',
-    avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200',
+    avatar: PROJECT_PHOTOS.testimonial1,
     role: 'Nutricionista Funcional',
     content: 'Já é um sucesso! Indico de olhos fechados para todos os meus pacientes. Encontrar lanches sem glúten reais, saborosos e sem açúcar refinado era um desafio enorme na rotina corrida.',
     rating: 5,
@@ -124,7 +125,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: '2',
     name: 'Camila Estilosa',
     handle: '@euestilosa',
-    avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200',
+    avatar: PROJECT_PHOTOS.testimonial2,
     role: 'Criadora de Conteúdo & Mãe',
     content: 'É perfeito!! Eu amei!!! Os cookies de tâmaras salvaram meu lanche da tarde na correria e os muffins de espinafre viraram o lanche favorito do meu filho.',
     rating: 5,
@@ -134,7 +135,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: '3',
     name: 'Juliana Mendes',
     handle: '@jumendes.fit',
-    avatar: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=200',
+    avatar: PROJECT_PHOTOS.testimonial3,
     role: 'Atleta Amadora & Celiaca',
     content: 'Sensacional! Como sou celíaca, tenho pavor de contaminação cruzada. A Dona Abobrinha me trouxe paz de espírito e um sabor caseiro inexplicável.',
     rating: 5

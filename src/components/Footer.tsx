@@ -1,6 +1,7 @@
 import React from 'react';
 import { Instagram, MapPin, Clock, Phone, Heart } from 'lucide-react';
 import { BRAND_INFO } from '../data/landingData';
+import { BrandLogo } from './BrandLogo';
 
 export const Footer: React.FC = () => {
   return (
@@ -11,14 +12,7 @@ export const Footer: React.FC = () => {
           
           {/* Brand Info */}
           <div className="space-y-3 md:col-span-2">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-emerald-800 text-amber-300 flex items-center justify-center font-bold text-xl border border-emerald-700">
-                🥒
-              </div>
-              <span className="font-serif font-extrabold text-2xl text-amber-100">
-                {BRAND_INFO.name}
-              </span>
-            </div>
+            <BrandLogo lightMode size="md" showTagline={false} />
 
             <p className="text-xs text-stone-300 max-w-sm leading-relaxed">
               Lanches artesanais, 100% sem glúten, sem conservantes e adoçados naturalmente com frutas e mel. Saúde com sabor de verdade!

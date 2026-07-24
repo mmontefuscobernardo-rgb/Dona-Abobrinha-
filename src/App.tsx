@@ -12,9 +12,9 @@ import { CtaFinal } from './components/CtaFinal';
 import { Footer } from './components/Footer';
 import { CartDrawer } from './components/CartDrawer';
 import { InteractiveBackground } from './components/InteractiveBackground';
+import { FloatingWhatsapp } from './components/FloatingWhatsapp';
 import { Product, CartItem } from './types';
 import { BRAND_INFO } from './data/landingData';
-import { MessageCircle, ShoppingBag } from 'lucide-react';
 
 export default function App() {
   const [cart, setCart] = useState<CartItem[]>([]);
@@ -126,29 +126,11 @@ export default function App() {
         onClearCart={handleClearCart}
       />
 
-      {/* Mobile Floating Sticky WhatsApp Button */}
-      <div className="fixed bottom-4 right-4 z-40 sm:hidden flex flex-col items-end gap-2">
-        {cartTotalItemsCount > 0 && (
-          <button
-            onClick={() => setIsCartOpen(true)}
-            className="flex items-center gap-2 bg-amber-400 text-emerald-950 font-black text-xs px-4 py-2.5 rounded-full shadow-lg border border-amber-300 animate-bounce"
-          >
-            <ShoppingBag className="w-4 h-4 text-emerald-900" />
-            <span>Ver Pedido ({cartTotalItemsCount})</span>
-          </button>
-        )}
-
-        <a
-          href={`https://wa.me/${BRAND_INFO.whatsappNumber}?text=${encodeURIComponent('Olá Dona Abobrinha! Gostaria de fazer um pedido de lanches saudáveis!')}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center gap-2 bg-emerald-700 text-white font-extrabold text-xs px-4 py-3.5 rounded-full shadow-2xl border-2 border-emerald-600 active:scale-95"
-          aria-label="Pedir no WhatsApp"
-        >
-          <MessageCircle className="w-5 h-5 fill-current text-emerald-200" />
-          <span>Pedir no WhatsApp</span>
-        </a>
-      </div>
+      {/* Sticky Floating WhatsApp Button & Cart Badge (Follows page scroll on all devices) */}
+      <FloatingWhatsapp
+        cartCount={cartTotalItemsCount}
+        onOpenCart={() => setIsCartOpen(true)}
+      />
 
     </div>
   );

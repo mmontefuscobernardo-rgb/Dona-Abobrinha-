@@ -1,6 +1,7 @@
 import React from 'react';
 import { MessageCircle, ShieldCheck, Star, HeartHandshake, CheckCircle2, ArrowRight } from 'lucide-react';
 import { BRAND_INFO } from '../data/landingData';
+import { PROJECT_PHOTOS } from '../data/photos';
 
 interface HeroProps {
   onExploreClick: () => void;
@@ -104,7 +105,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick }) => {
               {/* Main Product Card Visual */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-amber-100/60 transform rotate-1 hover:rotate-0 transition-transform duration-500">
                 <img
-                  src="https://images.unsplash.com/photo-1587536849024-da88f7229f38?auto=format&fit=crop&q=80&w=800"
+                  src={PROJECT_PHOTOS.hero}
                   alt="Muffins saudáveis e fresquinhos Dona Abobrinha"
                   className="w-full h-[380px] sm:h-[420px] object-cover"
                 />
